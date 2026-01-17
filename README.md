@@ -7,8 +7,8 @@ This repository is a monorepo for the TicTacToe Game App project, containing bot
 
 For the most up-to-date code, detailed documentation, and individual project instructions, please refer to the original repositories:
 
-- **Backend:** [https://github.com/SRG-21/tictactoe-backend](https://github.com/SRG-21/tictactoe-backend)
-- **Frontend:** [https://github.com/SRG-21/tictactoe-frontend](https://github.com/SRG-21/tictactoe-frontend)
+- **Backend:** [https://github.com/SRG-21/ticktactoe-backend](https://github.com/SRG-21/ticktactoe-backend)
+- **Frontend:** [https://github.com/SRG-21/ticktactoe-frontend](https://github.com/SRG-21/ticktactoe-frontend)
 
 > Note: The monorepo may not always have the latest updates from these repositories. Always check the original repos for the most current code and documentation.
 
